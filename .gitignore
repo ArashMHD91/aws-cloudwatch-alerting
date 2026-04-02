@@ -1,0 +1,6 @@
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+lambda/log_alert.zip
+.terraform.lock.hcl
